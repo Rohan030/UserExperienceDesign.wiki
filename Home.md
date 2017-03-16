@@ -4,4 +4,4 @@ User experience design (UX, UXD, UED or XD) is the process of enhancing user sat
 
 User experience design includes elements of interaction design, information architecture, user research, and other disciplines, and is concerned with all facets of the overall experience delivered to users. Following is a short analysis of its constituent parts.
 
-For more on User Experience visit:https://en.wikipedia.org/wiki/User_experience_design and http://www.techved.com
+For more on User Experience visit: https://en.wikipedia.org/wiki/User_experience_design and http://www.techved.com
